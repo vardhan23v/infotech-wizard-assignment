@@ -13,10 +13,11 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <div class="nav-wrap">
       <a class="brand" href="#home" aria-label="Infotech Wizard home">
-        <img src="assets/Logo.png" alt="Infotech Wizard">
+        <img src="assets/Logo.png" width="158" height="50" alt="Infotech Wizard" decoding="async">
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
         <span></span><span></span><span></span>
@@ -33,24 +34,27 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="hero" id="home" aria-labelledby="hero-heading">
       <div class="hero-inner">
         <div class="hero-copy">
           <h1 id="hero-heading">Simplifying Compliance for Research Analysts</h1>
           <p class="hero-intro">Stay focused on your insights—we’ll handle the compliance. Our expert solutions ensure your research practices meet every regulatory requirement with confidence and ease</p>
           <ul class="benefit-list">
-            <li><img src="assets/check-sign.png" alt="" aria-hidden="true">End-to-end compliance support</li>
-            <li><img src="assets/check-sign.png" alt="" aria-hidden="true">Regulatory filings made simple</li>
-            <li><img src="assets/check-sign.png" alt="" aria-hidden="true">Tailored solutions for independent analysts &amp; firms</li>
+            <li><img src="assets/check-sign.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">End-to-end compliance support</li>
+            <li><img src="assets/check-sign.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">Regulatory filings made simple</li>
+            <li><img src="assets/check-sign.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">Tailored solutions for independent analysts &amp; firms</li>
           </ul>
           <div class="hero-actions">
             <a class="button button-primary" href="#why-compliance">Get Started</a>
             <a class="button button-outline" href="#why-compliance">Book a Consultation</a>
           </div>
         </div>
-        <div class="hero-art" aria-label="Research analyst working with compliance insights">
-          <img src="assets/Banner Image.png" alt="Illustration of a research analyst with client rating and professional trust statistics">
+        <div class="hero-art">
+          <picture>
+            <source type="image/webp" srcset="assets/banner-512.webp 512w, assets/banner-1109.webp 1109w" sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1100px) min(650px, calc(100vw - 48px)), 739px">
+            <img src="assets/Banner Image.png" width="1109" height="911" alt="Research analyst illustration with a 4.8 client rating and trust from 250+ professionals" fetchpriority="high" decoding="async">
+          </picture>
         </div>
       </div>
     </section>
@@ -62,18 +66,23 @@
           <p>In today’s regulatory environment, even a small oversight can lead to penalties, reputational risks, and loss of client trust. We help Research Analysts and firms navigate complex compliance requirements so they can focus on delivering high-quality research without worry.</p>
         </div>
         <div class="why-content" id="services">
-          <div class="section-art"><img src="assets/Section2-Image.png" alt="Research analyst reviewing compliance data"></div>
+          <div class="section-art">
+            <picture>
+              <source type="image/webp" srcset="assets/section-400.webp 400w, assets/section-708.webp 708w" sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1100px) min(594px, calc(100vw - 40px)), 594px">
+              <img src="assets/Section2-Image.png" width="708" height="721" alt="Research analyst reviewing compliance data" loading="lazy" decoding="async">
+            </picture>
+          </div>
           <div class="feature-list">
             <article class="feature-card">
-              <img src="assets/Regulatory Clarity.png" alt="" aria-hidden="true">
+              <img src="assets/Regulatory Clarity.png" width="36" height="36" alt="" aria-hidden="true" decoding="async">
               <div><h3>Regulatory Clarity</h3><p>We decode complex compliance rules into simple, actionable steps.</p></div>
             </article>
             <article class="feature-card">
-              <img src="assets/Hassle-Free Filings Clarity.png" alt="" aria-hidden="true">
+              <img src="assets/Hassle-Free Filings Clarity.png" width="36" height="36" alt="" aria-hidden="true" decoding="async">
               <div><h3>Hassle-Free Filings Clarity</h3><p>From registration to ongoing reporting—we manage it end-to-end.</p></div>
             </article>
             <article class="feature-card">
-              <img src="assets/Risk Protection.png" alt="" aria-hidden="true">
+              <img src="assets/Risk Protection.png" width="36" height="36" alt="" aria-hidden="true" decoding="async">
               <div><h3>Risk Protection</h3><p>Stay ahead of audits, inspections, and compliance gaps with proactive support.</p></div>
             </article>
           </div>

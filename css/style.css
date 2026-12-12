@@ -14,6 +14,10 @@ html { scroll-behavior: smooth; }
 body { margin: 0; min-width: 320px; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
+:where(a, button):focus-visible { outline: 3px solid #172c8c; outline-offset: 3px; }
+.skip-link { position: fixed; z-index: 20; top: 8px; left: 8px; padding: 12px 16px; transform: translateY(calc(-100% - 16px)); border-radius: 5px; background: #172c8c; color: #fff; font-weight: 600; }
+.skip-link:focus-visible { transform: translateY(0); }
+#main-content { scroll-margin-top: 16px; }
 .site-header { height: 100px; background: #fff; position: relative; z-index: 5; }
 .nav-wrap { width: min(1240px, calc(100% - 48px)); height: 100%; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: flex; align-items: center; flex: 0 0 auto; width: 159px; }
@@ -41,6 +45,7 @@ h1 { font-size: 64px; line-height: 1.328; letter-spacing: -.9px; font-weight: 70
 .hero-actions { margin-top: 26px; display: flex; gap: 24px; }
 .hero-actions .button { width: 213px; padding: 0 8px; }
 .hero-art { align-self: center; position: relative; width: 100%; max-width: 739px; margin-left: -1px; }
+.hero-art picture { display: block; }
 .hero-art img { display: block; width: 100%; height: auto; }
 .why-section { background: #fff; padding: 50px 24px; }
 .why-inner { width: min(1240px, 100%); margin: 0 auto; }
@@ -49,6 +54,7 @@ h2 { margin: 0; max-width: 604px; font-size: 48px; line-height: 70px; letter-spa
 .why-intro > p { margin: 6px 0 0; max-width: 604px; font-size: 18px; line-height: 32px; }
 .why-content { display: grid; grid-template-columns: 1fr 1fr; column-gap: 52px; align-items: center; margin-top: 36px; }
 .section-art { width: 100%; aspect-ratio: 1 / 1; display: grid; place-items: center; overflow: hidden; }
+.section-art picture { display: block; width: 100%; height: 100%; }
 .section-art img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .feature-list { display: grid; gap: 40px; }
 .feature-card { min-height: 142px; background: var(--mist); padding: 20px; display: flex; align-items: flex-start; gap: 20px; }

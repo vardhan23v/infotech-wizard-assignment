@@ -13,7 +13,8 @@ Responsive HTML/CSS/JavaScript implementation of the supplied Infotech Wizard Fi
 - Desktop navigation and accessible mobile menu
 - Compliance hero and overview sections
 - Regulatory clarity, filings, and risk protection feature cards
-- Supplied artwork and icon assets
+- Supplied artwork and icon assets with responsive WebP sources and PNG fallbacks
+- Keyboard skip link, visible focus indicators, and reduced-motion support
 - Responsive layouts across mobile, tablet, and desktop
 
 ## Project structure
@@ -51,6 +52,8 @@ Captured at the requested viewport sizes:
 - No horizontal overflow from 320px through 1920px in the tested width sweep.
 - All supplied page images loaded; no browser console or page errors at the requested viewports.
 - Mobile menu opens, updates its accessible expanded state, and closes after navigation.
+- Keyboard skip link and focus indicators support keyboard navigation.
+- Responsive WebP sources reduce image payload while preserving PNG fallbacks.
 - Desktop and tablet section/artboard heights match the supplied 1440px and 768px Figma frames; mobile artboard height also matches.
 
 ## Deployment
