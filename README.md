@@ -64,4 +64,4 @@ The deployment excludes the local viewport screenshots. The project remains a lo
 
 ## Visual comparison notes
 
-The desktop hero copy and section positions, plus the 1440px and 768px artboard section heights, follow the decoded Figma frame geometry. The mobile artboard height also matches; its compliance section begins about 2px above the frame coordinate and runs about 3px taller. At desktop, the hero illustration frame is about 1px left and 5px below the Figma frame position. I reviewed the browser screenshots against the decoded frame geometry and provided assets; I did not produce a pixel-difference image because the local `.fig` parser does not render Figma frames to reference PNGs.
+The desktop hero copy and illustration positions now align with the decoded Figma geometry, and the 1440px and 768px artboard section heights match. The mobile artboard height and compliance-section start also match; that section runs about 3px taller. I reviewed browser screenshots against decoded frame geometry and supplied assets; I did not produce a pixel-difference image because the local `.fig` parser does not render reference PNGs.
