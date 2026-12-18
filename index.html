@@ -23,13 +23,21 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="primary-navigation" class="primary-nav" aria-label="Primary navigation">
-        <a class="active" href="#home">Home</a>
-        <a href="#why-compliance">About us</a>
-        <a href="#services">Our Services</a>
-        <a href="#services">Pricing</a>
-        <a href="#services">FAQ</a>
-        <a href="#why-compliance">Contact</a>
+        <div class="drawer-head">
+          <a class="brand" href="#home" aria-label="Infotech Wizard home"><img src="assets/Logo.png" width="158" height="50" alt="Infotech Wizard" decoding="async"></a>
+          <button class="drawer-close" type="button" aria-label="Dismiss side menu"><span></span><span></span></button>
+        </div>
+        <div class="drawer-links">
+          <a class="active" href="#home"><img src="assets/Home.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">Home</a>
+          <a href="#why-compliance"><img src="assets/AboutUs.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">About us</a>
+          <a href="#services"><img src="assets/Our Services.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">Our Services</a>
+          <a href="#services"><img src="assets/Pricing.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">Pricing</a>
+          <a href="#services"><img src="assets/FAQ.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">FAQ</a>
+          <a href="#why-compliance"><img src="assets/Contact.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">Contact</a>
+        </div>
+        <a class="button button-primary drawer-contact" href="#why-compliance"><img class="button-icon" src="assets/Contact-icon.png" width="26" height="26" alt="" aria-hidden="true" decoding="async">Contact Us</a>
       </nav>
+      <button class="menu-backdrop" type="button" aria-label="Dismiss menu backdrop" tabindex="-1" hidden></button>
       <a class="button button-primary header-contact" href="#why-compliance"><img class="button-icon" src="assets/Contact-icon.png" width="26" height="26" alt="" aria-hidden="true" decoding="async">Contact us</a>
     </div>
   </header>
@@ -38,7 +46,7 @@
     <section class="hero" id="home" aria-labelledby="hero-heading">
       <div class="hero-inner">
         <div class="hero-copy">
-          <h1 id="hero-heading">Simplifying Compliance for Research Analysts</h1>
+          <h1 id="hero-heading">Simplifying <span class="heading-accent">Compliance</span> for Research Analysts</h1>
           <p class="hero-intro">Stay focused on your insights—we’ll handle the compliance. Our expert solutions ensure your research practices meet every regulatory requirement with confidence and ease</p>
           <ul class="benefit-list">
             <li><img src="assets/check-sign.png" width="24" height="24" alt="" aria-hidden="true" decoding="async">End-to-end compliance support</li>
@@ -57,6 +65,7 @@
           </picture>
         </div>
       </div>
+      <img class="hero-bottom-arrows" src="assets/Vector1.png" width="138" height="35" alt="" aria-hidden="true" decoding="async">
     </section>
 
     <section class="why-section" id="why-compliance" aria-labelledby="why-heading">
@@ -71,6 +80,8 @@
               <source type="image/webp" srcset="assets/section-400.webp 400w, assets/section-708.webp 708w" sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1100px) min(594px, calc(100vw - 40px)), 594px">
               <img src="assets/Section2-Image.png" width="708" height="721" alt="Research analyst reviewing compliance data" loading="lazy" decoding="async">
             </picture>
+            <img class="compliance-arrow" src="assets/Vector2.png" width="36" height="129" alt="" aria-hidden="true" decoding="async">
+            <img class="section-bottom-arrows" src="assets/Vector1.png" width="138" height="35" alt="" aria-hidden="true" decoding="async">
           </div>
           <div class="feature-list">
             <article class="feature-card">
