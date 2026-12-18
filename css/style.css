@@ -51,7 +51,7 @@ button { font: inherit; }
 }
 .hero-copy { position: relative; z-index: 1; padding: 0; transform: translateY(7px); }
 h1 { font-size: 64px; line-height: 1.328; letter-spacing: -.9px; font-weight: 700; margin: 0; max-width: 620px; }
-.heading-accent { position: relative; white-space: nowrap; }
+.heading-accent { position: relative; white-space: nowrap; color: var(--blue); }
 .heading-accent::after { content: ""; position: absolute; left: -2px; bottom: -8px; width: calc(100% + 10px); height: 15px; background: url("../assets/underline-Vector.png") center / 100% 100% no-repeat; }
 .hero-intro { max-width: 606px; margin: 26px 0 0; font-size: 18px; line-height: 32px; font-weight: 400; }
 .benefit-list { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 6px; }
@@ -67,6 +67,7 @@ h1 { font-size: 64px; line-height: 1.328; letter-spacing: -.9px; font-weight: 70
 .why-inner { width: min(1240px, 100%); margin: 0 auto; }
 .why-intro { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; align-items: start; }
 h2 { margin: 0; max-width: 604px; font-size: 48px; line-height: 70px; letter-spacing: -.35px; font-weight: 600; }
+.why-heading-accent { color: var(--blue); background: url("../assets/underline-Vector.png") center bottom / 100% 13px no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .why-intro > p { margin: 6px 0 0; max-width: 604px; font-size: 18px; line-height: 32px; }
 .why-content { display: grid; grid-template-columns: 1fr 1fr; column-gap: 52px; align-items: center; margin-top: 36px; position: relative; }
 .section-art { width: 100%; height: 594px; aspect-ratio: 1 / 1; display: grid; place-items: center; overflow: visible; position: relative; }
