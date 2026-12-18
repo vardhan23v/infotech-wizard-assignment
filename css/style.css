@@ -63,7 +63,7 @@ h1 { font-size: 64px; line-height: 1.328; letter-spacing: -.9px; font-weight: 70
 .hero-art picture { display: block; }
 .hero-art img { display: block; width: 100%; height: auto; }
 .hero-bottom-arrows { position: absolute; left: 0; top: 703px; width: 138px; height: 35px; object-fit: contain; }
-.why-section { background: #fff; padding: 50px 24px; }
+.why-section { position: relative; background: #fff; padding: 50px 24px; }
 .why-inner { width: min(1240px, 100%); margin: 0 auto; }
 .why-intro { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; align-items: start; }
 h2 { margin: 0; max-width: 604px; font-size: 48px; line-height: 70px; letter-spacing: -.35px; font-weight: 600; }
@@ -74,7 +74,7 @@ h2 { margin: 0; max-width: 604px; font-size: 48px; line-height: 70px; letter-spa
 .section-art picture { display: block; width: 100%; height: 100%; }
 .section-art img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .compliance-arrow { position: absolute; z-index: 1; left: 446px; top: -32px; width: 102px !important; height: 89px !important; object-fit: contain !important; transform: rotate(-45deg); opacity: .9; }
-.section-bottom-arrows { display: none !important; }
+.section-bottom-arrows { display: block; position: absolute; z-index: 1; left: 0; bottom: 8px; width: 138px; height: 35px; object-fit: contain; }
 .feature-list { display: grid; gap: 40px; }
 .feature-card { min-height: 142px; background: var(--mist); padding: 20px; display: flex; align-items: flex-start; gap: 20px; }
 .feature-card > img { width: 36px; height: 36px; object-fit: contain; flex: 0 0 auto; }
@@ -140,7 +140,6 @@ h3 { margin: 0; font-size: 24px; line-height: 32px; font-weight: 600; }
   .hero-actions .button { width: 100%; min-height: 46px; }
   .hero-art { width: 100%; max-width: 440px; margin: 47px auto 0; align-self: center; }
   .hero-art::before { content: ""; position: absolute; z-index: 1; top: 0; left: 0; width: 86px; height: 24px; background: var(--mist); }
-  .hero-art::after { content: ""; position: absolute; z-index: 2; top: 0; left: 50%; width: 85px; height: 21px; transform: translateX(-50%); background: url("../assets/Vector1.png") center / contain no-repeat; }
   .hero-bottom-arrows { display: none; }
   .hero { margin-bottom: 52.25px; }
   .why-section { padding: 0 16px; }
@@ -151,7 +150,7 @@ h3 { margin: 0; font-size: 24px; line-height: 32px; font-weight: 600; }
   .why-content { display: flex; flex-direction: column; gap: 26px; margin-top: 36px; }
   .section-art { width: 100%; height: calc(100vw - 32px); aspect-ratio: 1 / 1; }
   .compliance-arrow { left: auto; right: 2px; top: 16px; width: 74px !important; height: 64px !important; transform: rotate(-45deg); }
-  .section-bottom-arrows { display: block !important; position: absolute; left: 50%; bottom: -14px; width: 85px !important; height: 21px !important; object-fit: contain !important; transform: translateX(-50%); }
+  .section-bottom-arrows { left: 0; bottom: 0; width: 110px; height: 28px; }
   .feature-list { width: 100%; gap: 26px; }
   .feature-card { min-height: 0; padding: 20px; gap: 16px; }
   .feature-card h3 { font-size: 22px; line-height: 32px; }
